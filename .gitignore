@@ -49,3 +49,8 @@ yarn-error.*
 
 # Supabase temp files
 supabase/.temp/
+
+# Chave de conta de servico do Google Play (NUNCA commitar)
+google-service-account*.json
+play-service-account*.json
+*-service-account.json
